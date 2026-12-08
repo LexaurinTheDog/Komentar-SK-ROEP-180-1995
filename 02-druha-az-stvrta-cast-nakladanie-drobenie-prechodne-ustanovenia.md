@@ -410,7 +410,7 @@ Príklad: Obec zabezpečí, aby pracovník obecného úradu navštívil imobiln�
 
 > Konanie podľa tohto zákona je oslobodené od správnych poplatkov.
 
-Ustanovenie § 27 oslobodzuje konanie podľa tohto zákona od správnych poplatkov. Oslobodenie sa vzťahuje na konanie ako celok, vrátane návrhov na potvrdenie vydržania (§ 11, § 11a, § 12). Jeho účelom je neodrádzať vlastníkov od účasti na konaní, ktoré je vo verejnom záujme. Od poplatkov treba odlíšiť príspevok podľa § 10, ktorý oslobodením dotknutý nie je.
+Ustanovenie § 27 oslobodzuje konanie podľa tohto zákona od správnych poplatkov. Oslobodenie sa vzťahuje na konanie ako celok, vrátane návrhov na potvrdenie vydržania (§ 11), na reálne rozdelenie pozemku (§ 11a) a na nápravu podľa § 12. Jeho účelom je neodrádzať vlastníkov od účasti na konaní, ktoré je vo verejnom záujme. Od poplatkov treba odlíšiť príspevok podľa § 10, ktorý oslobodením dotknutý nie je.
 
 ### § 28
 
